@@ -1,4 +1,4 @@
-[Disk Usage Monitoring]
+[Disk Usage Monitoring](https://github.com/SeshadriRC/shell-scripting-projects/wiki/Scripting#disk-usage-monitoring)
 
 # Disk Usage Monitoring
 
